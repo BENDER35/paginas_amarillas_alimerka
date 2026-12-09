@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/bin/Debug/net8.0/AlimerkaContactSearch
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/bin/Debug/net8.0/AlimerkaContactSearch.deps.json
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/bin/Debug/net8.0/AlimerkaContactSearch.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/bin/Debug/net8.0/AlimerkaContactSearch.dll
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/bin/Debug/net8.0/AlimerkaContactSearch.pdb
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.dll
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/refint/AlimerkaContactSearch.dll
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.pdb
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/AlimerkaContactSearch.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net8.0/ref/AlimerkaContactSearch.dll
