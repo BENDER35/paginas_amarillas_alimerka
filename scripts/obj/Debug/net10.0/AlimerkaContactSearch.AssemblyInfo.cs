@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AlimerkaContactSearch")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9460c73fb8ae757d06eb4352a1c23f4cf00bcaf8")]
 [assembly: System.Reflection.AssemblyProductAttribute("AlimerkaContactSearch")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AlimerkaContactSearch")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

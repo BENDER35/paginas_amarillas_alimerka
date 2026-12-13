@@ -12,3 +12,4 @@
 /home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net10.0/AlimerkaContactSearch.pdb
 /home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net10.0/AlimerkaContactSearch.genruntimeconfig.cache
 /home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net10.0/ref/AlimerkaContactSearch.dll
+/home/bender/Descargas/paginas_amarillas_alimerka/scripts/obj/Debug/net10.0/AlimerkaContactSearch.sourcelink.json
